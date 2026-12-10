@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fef8f3">
+<title>Portal de Verano | Laguna Pastahue</title>
+<meta name="description" content="SUP o kayak, brunch y Vision Board 2027. Domingo 20 de diciembre, Laguna Pastahue, Chiloé.">
+<meta property="og:title" content="Portal de Verano · Laguna Pastahue">
+<meta property="og:description" content="Domingo 20 de diciembre · SUP o kayak, brunch y Vision Board 2027.">
+<meta property="og:image" content="img/portada.jpg">
+<link rel="icon" href="img/soluna.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#fef8f3;--rosa:#fbe9ea;--rosa2:#f3d6d9;--ciruela:#3d242c;--suave:#6f525a;--oro:#d4a359;--oro-osc:#7e5713;--serif:'Playfair Display',Georgia,serif;--sans:'Plus Jakarta Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--ciruela);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--oro-osc);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.caja{width:min(640px,100% - 40px);margin:auto}
+section{padding:52px 0}
+.rosa{background:var(--rosa)}
+.ceja{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--oro-osc);text-align:center;margin:0 0 6px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,13vw,68px)}
+h2{font-size:clamp(30px,8vw,40px);text-align:center;margin-bottom:28px}
+h3{font-size:24px}
+em{color:var(--oro-osc)}
+.astro{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--oro);font-size:18px}
+.astro:before,.astro:after{content:"";width:44px;height:1px;background:var(--oro);opacity:.6}
+
+/* portada */
+header{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 0}
+header img{width:44px;height:44px;border-radius:50%}
+header span{font-family:var(--serif);font-size:20px}
+.portada{text-align:center;padding:6px 0 44px}
+.arco{border-radius:999px 999px 20px 20px;border:1px solid var(--oro);padding:8px;margin:14px auto 26px;max-width:440px}
+.arco img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 14px 14px}
+.fecha{background:var(--rosa);border:1px solid var(--rosa2);border-radius:18px;padding:14px 18px;margin:22px auto;max-width:420px;font-weight:600}
+.fecha a{display:block;font-weight:500;color:var(--suave);text-decoration:none;text-underline-offset:3px}
+.intro{color:var(--suave);margin:0 auto;max-width:460px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 26px;border-radius:999px;background:var(--oro);color:var(--ciruela);font-weight:700;text-decoration:none;text-align:center}
+.btn:hover{background:#c9964c}
+.btn.borde{background:transparent;border:1.5px solid var(--ciruela)}
+.btn.borde:hover{background:var(--rosa)}
+
+/* experiencias */
+.exp{margin:0 0 36px;text-align:center}
+.exp:last-child{margin-bottom:0}
+.exp img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:180px 180px 20px 20px;margin-bottom:16px}
+.exp img.entera{object-fit:contain;background:#fff;padding:34px 28px 18px}
+.exp p{color:var(--suave);margin:8px auto 0;max-width:460px}
+
+/* itinerario */
+.horas{list-style:none;margin:0;padding:0 0 0 22px;border-left:1.5px solid var(--oro)}
+.horas li{position:relative;padding:0 0 22px 6px}
+.horas li:before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--oro);border:3px solid var(--crema)}
+.horas b{display:block;font-size:13px;letter-spacing:.08em;color:var(--oro-osc)}
+.horas h3{font-size:21px}
+.horas p{margin:2px 0 0;color:var(--suave)}
+.nota{font-size:14px;color:var(--suave);text-align:center;margin:8px 0 0}
+
+/* valores */
+.aviso{text-align:center;margin:-14px auto 26px;color:var(--suave);max-width:440px}
+.precio{background:#fff;border:1px solid var(--rosa2);border-radius:24px;padding:24px 20px;text-align:center;margin-bottom:14px}
+.precio.destacado{border:2px solid var(--oro)}
+.precio small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.chip{display:inline-block;background:var(--rosa2);border-radius:999px;padding:3px 14px;font-size:13px;font-weight:700;margin-top:10px}
+.monto{font-family:var(--serif);font-size:46px;line-height:1.2;margin:8px 0 0}
+.precio p{margin:0 0 16px;color:var(--suave)}
+.precio .btn{width:100%}
+
+/* listas y condiciones */
+.listas{display:grid;gap:14px}
+.lista{background:#fff;border:1px solid var(--rosa2);border-radius:24px;padding:22px}
+.lista ul{list-style:none;margin:12px 0 0;padding:0}
+.lista li{padding:5px 0 5px 28px;position:relative}
+.lista li:before{content:"☼";position:absolute;left:0;color:var(--oro-osc);font-size:18px}
+.lista p{margin:12px 0 0;color:var(--suave);font-size:15px}
+.seguridad{background:#fff;border-left:4px solid var(--oro);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.seguridad h3{font-size:21px;margin-bottom:8px}
+.seguridad p{margin:0}
+details{border-bottom:1px solid rgba(61,36,44,.14)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0;font:500 19px/1.3 var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:400 26px var(--sans);color:var(--oro-osc)}
+details[open] summary:after{content:"−"}
+details p{margin:0 0 18px;color:var(--suave)}
+
+/* cierre */
+.cierre{text-align:center}
+.cierre img.foto{width:100%;max-width:440px;margin:0 auto 26px;aspect-ratio:4/3;object-fit:cover;border-radius:999px 999px 20px 20px}
+.cierre h2{margin-bottom:20px}
+footer{text-align:center;padding:30px 0 20px;font-size:14px;color:var(--suave)}
+.marcas{display:flex;justify-content:center;gap:28px;margin-bottom:14px}
+.marcas a{text-decoration:none;display:grid;justify-items:center;gap:6px}
+.marcas img{width:64px;height:64px;border-radius:50%}
+
+.fijo{position:fixed;left:0;right:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;background:linear-gradient(transparent,var(--crema) 45%)}
+.fijo .btn{width:min(420px,100%);box-shadow:0 8px 24px rgba(61,36,44,.18)}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="img/soluna.jpg" alt="" width="44" height="44">
+  <span>Estudio Soluna</span>
+</header>
+
+<main>
+<div class="caja portada">
+  <div class="astro">☼ ☾</div>
+  <div class="arco"><img src="img/portada.jpg" alt="Atardecer sobre una laguna rodeada de bosque" fetchpriority="high"></div>
+  <p class="ceja">Estudio Soluna × Brisa Dulce</p>
+  <h1>Portal de <em>Verano</em></h1>
+  <div class="fecha">
+    Domingo 20 de diciembre 2026<br>10:00 a 13:00 aprox.
+    <a href="https://www.google.com/maps?q=-42.371275,-73.824145" target="_blank" rel="noopener">Muelle, Laguna Pastahue<br><u>Ver ubicación</u></a>
+  </div>
+  <p class="intro">Una mañana junto al agua, rodeada de naturaleza, para disfrutar, conectar y manifestar tu 2027. SUP en la laguna, brunch y un taller de Vision Board para comenzar el año con intención.</p>
+</div>
+
+<section class="rosa">
+  <div class="caja">
+    <p class="ceja">La mañana</p>
+    <h2>Tres <em>experiencias</em></h2>
+    <article class="exp">
+      <img src="img/sup.jpg" alt="Tablas de SUP sobre el agua" loading="lazy">
+      <h3>SUP & kayak</h3>
+      <p>Explora la laguna y disfruta del paisaje desde el agua. Cada participante debe llevar su SUP o kayak; podemos coordinar kayak con cupos limitados si lo solicitas antes de reservar.</p>
+    </article>
+    <article class="exp">
+      <img src="img/brunch.jpg" alt="Mesa de brunch con flores" loading="lazy">
+      <h3>Brunch</h3>
+      <p>Una pausa para compartir y disfrutar una mesa preparada especialmente por Brisa Dulce.</p>
+    </article>
+    <article class="exp">
+      <img class="entera" src="img/2027.webp" alt="2027 bordado con un sol" loading="lazy">
+      <h3>Vision Board 2027</h3>
+      <p>Crea un panel de imágenes y palabras para visualizar y manifestar tus sueños, metas y propósitos para el año que comienza.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="caja">
+    <p class="ceja">Así viviremos la mañana</p>
+    <h2>Itinerario</h2>
+    <ol class="horas">
+      <li><b>10:00</b><h3>Bienvenida</h3><p>Encuentro e indicaciones generales.</p></li>
+      <li><b>10:15</b><h3>SUP y kayak</h3><p>Tiempo para disfrutar la laguna.</p></li>
+      <li><b>11:15</b><h3>Brunch</h3><p>Preparación especial de Brisa Dulce.</p></li>
+      <li><b>11:45</b><h3>Vision Board 2027</h3><p>Ideas, sueños e intenciones para el año que comienza.</p></li>
+      <li><b>13:00</b><h3>Cierre</h3><p>Despedida de esta experiencia compartida.</p></li>
+    </ol>
+    <p class="nota">Los horarios y el orden de las actividades son referenciales y podrán ajustarse según las condiciones del entorno y el desarrollo de la jornada.</p>
+  </div>
+</section>
+
+<section class="rosa" id="valores">
+  <div class="caja">
+    <p class="ceja">Inscripciones abiertas</p>
+    <h2>Reserva tu <em>lugar</em></h2>
+    <p class="aviso">Cupos limitados: las inscripciones estarán disponibles hasta completar la capacidad de la experiencia.</p>
+    <div class="precio destacado">
+      <small>Alumnas Estudio Soluna</small>
+      <span class="chip">20% de descuento</span>
+      <div class="monto">$20.000</div>
+      <p>Por persona · ahorras $5.000</p>
+      <a class="btn" href="https://wa.me/56935554127?text=Hola%2C%20soy%20alumna%20de%20Estudio%20Soluna%20y%20quiero%20inscribirme%20en%20Portal%20de%20Verano%20con%20el%2020%25%20de%20descuento%20%28%2420.000%29." target="_blank" rel="noopener">Me quiero inscribir</a>
+    </div>
+    <div class="precio">
+      <small>Ven acompañada</small>
+      <div class="monto">$40.000</div>
+      <p>Dos personas · ahorran $10.000</p>
+      <a class="btn borde" href="https://wa.me/56935554127?text=Hola%2C%20quiero%20inscribirme%20en%20Portal%20de%20Verano%20con%20la%20promoci%C3%B3n%20de%20dos%20personas%20por%20%2440.000." target="_blank" rel="noopener">Nos queremos inscribir</a>
+    </div>
+    <div class="precio">
+      <small>Entrada general</small>
+      <div class="monto">$25.000</div>
+      <p>Por persona</p>
+      <a class="btn borde" href="https://wa.me/56935554127?text=Hola%2C%20quiero%20inscribirme%20en%20Portal%20de%20Verano%20con%20entrada%20general%20de%20%2425.000." target="_blank" rel="noopener">Me quiero inscribir</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="caja">
+    <p class="ceja">Antes de venir</p>
+    <h2>Qué incluye y qué <em>llevar</em></h2>
+    <div class="listas">
+      <div class="lista">
+        <h3>Incluye</h3>
+        <ul>
+          <li>Encuentro recreativo en SUP o kayak</li>
+          <li>Brunch de Brisa Dulce</li>
+          <li>Taller Vision Board 2027</li>
+          <li>Block, tijeras, pegamento y fotografías</li>
+        </ul>
+        <p>Si quieres personalizar tu tablero, trae revistas, imágenes impresas, frases, stickers o plumones.</p>
+      </div>
+      <div class="lista">
+        <h3>Lleva</h3>
+        <ul>
+          <li>Tu SUP o kayak y remo</li>
+          <li>Chaleco salvavidas (obligatorio)</li>
+          <li>Traje de baño y ropa que se pueda mojar</li>
+          <li>Toalla y ropa de cambio</li>
+          <li>Protector solar y jockey</li>
+          <li>Agua y algún snack, si lo necesitas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rosa">
+  <div class="caja">
+    <h2>Información <em>importante</em></h2>
+    <div class="seguridad">
+      <h3>Seguridad en el agua</h3>
+      <p>Es un encuentro recreativo, no una clase ni instrucción de SUP. Paulina Cárdenas, directora de Estudio Soluna, acompañará al grupo. <strong>Ninguna de las organizadoras es instructora certificada en SUP y no habrá servicio de salvavidas. El chaleco salvavidas es obligatorio durante todo el recorrido en el agua.</strong> Cada participante debe evaluar sus propias capacidades y las condiciones del momento antes de ingresar.</p>
+    </div>
+    <details><summary>¿Y si no tengo SUP o kayak?</summary><p>Cada persona debe llevar el suyo. Si necesitas que coordinemos un kayak, avísanos antes de reservar; hay cupos limitados.</p></details>
+    <details><summary>Ubicación y traslado</summary><p>Nos reuniremos en el muelle de Laguna Pastahue. No contamos con transporte exclusivo, pero podemos ayudar a coordinar traslados compartidos entre asistentes y organizadoras. Si necesitas movilización, coméntanos al inscribirte.</p></details>
+    <details><summary>Clima y posibles cambios</summary><p>Con lluvias leves que permitan la actividad acuática, podremos adaptar la jornada: el brunch y el taller se harán en un espacio interior. Con tormentas eléctricas, vientos intensos u otras condiciones que comprometan la seguridad, la actividad se suspende y se informará a todas las inscritas.</p></details>
+    <details><summary>Pago y reserva</summary><p>La inscripción se confirma mediante transferencia bancaria. Al contactarnos por WhatsApp te enviaremos los datos para asegurar tu cupo.</p></details>
+    <details><summary>Cancelaciones y reembolsos</summary><p>Si cancelas tu asistencia, el pago no es reembolsable, pero puedes ceder tu cupo a otra persona avisándonos antes su nombre. <strong>Si la organización suspende la actividad, se devuelve la totalidad del pago.</strong></p></details>
+    <details><summary>Registro fotográfico</summary><p>Durante la actividad se tomarán fotografías que podrán usarse en las comunicaciones y publicidad de Portal de Verano y las marcas organizadoras. Si prefieres no aparecer, avísanos al inscribirte.</p></details>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="caja">
+    <img class="foto" src="img/cierre.jpg" alt="Baño en el agua al atardecer" loading="lazy">
+    <div class="astro">☼ ☾</div>
+    <h2>Tu 2027 comienza con una <em>intención</em></h2>
+    <a class="btn" href="https://wa.me/56935554127?text=Hola%2C%20quiero%20inscribirme%20en%20Portal%20de%20Verano.%20Me%20gustar%C3%ADa%20consultar%20por%20los%20detalles." target="_blank" rel="noopener">Inscribirme por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer class="caja">
+  <div class="marcas">
+    <a href="https://www.instagram.com/estudio.soluna/" target="_blank" rel="noopener"><img src="img/soluna.jpg" alt="" loading="lazy">@estudio.soluna</a>
+    <a href="https://www.instagram.com/brisadulce.__/" target="_blank" rel="noopener"><img src="img/brisa_dulce.jpg" alt="" loading="lazy">@brisadulce.__</a>
+  </div>
+  Portal de Verano · Chiloé · 2026
+</footer>
+
+<div class="fijo"><a class="btn" href="https://wa.me/56935554127?text=Hola%2C%20quiero%20reservar%20mi%20cupo%20para%20Portal%20de%20Verano." target="_blank" rel="noopener">Reservar por WhatsApp</a></div>
+</body>
+</html>
